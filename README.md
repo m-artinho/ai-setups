@@ -1,14 +1,7 @@
-# linkedin-prompts
+# ai setups
 
-this is where i share ways to work with ai, with one folder for each post.
+how i'd set up ai for pm work. each folder explains the idea first, with a made-up example.
 
-you can read through it yourself, or paste this into your ai:
+- [project notes your ai keeps up to date](kb-for-pms): meetings go in, and decisions, open questions and your tasks come out, each linked to its source.
 
-```
-read https://github.com/m-artinho/linkedin-prompts
-tell me what's in there and what would be useful for how i work.
-```
-
-## folders
-
-- [kb-for-pms](kb-for-pms): a project knowledge base that your ai keeps up to date from meetings and notes
+by [arthur martinho](https://m-art.dev)
